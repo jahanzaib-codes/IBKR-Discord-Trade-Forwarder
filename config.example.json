@@ -1,0 +1,64 @@
+{
+  "accounts": {
+    "account_a": {
+      "label": "Account A",
+      "enabled": true,
+      "ibkr": {
+        "host": "127.0.0.1",
+        "port": 7497,
+        "client_id": 1,
+        "account_id": "YOUR_IBKR_ACCOUNT_ID"
+      },
+      "discord": {
+        "webhook_url": "YOUR_DISCORD_WEBHOOK_URL",
+        "bot_name": "IBKR Trade Bot",
+        "avatar_url": ""
+      },
+      "message_format": {
+        "embed_style": true,
+        "entry_title": "\ud83d\udcc8 New Trade Executed",
+        "exit_title": "\ud83d\udcc9 Trade Closed",
+        "footer_text": "IBKR Trade Forwarder",
+        "show_pnl": true,
+        "show_avg_price": true,
+        "show_order_id": true,
+        "show_account": false,
+        "entry_color": 3066993,
+        "exit_color": 15548997
+      }
+    },
+    "account_b": {
+      "label": "Account B",
+      "enabled": false,
+      "ibkr": {
+        "host": "127.0.0.1",
+        "port": 4001,
+        "client_id": 2,
+        "account_id": "YOUR_IBKR_ACCOUNT_ID_2"
+      },
+      "discord": {
+        "webhook_url": "YOUR_DISCORD_WEBHOOK_URL_2",
+        "bot_name": "IBKR Trade Bot 2",
+        "avatar_url": ""
+      },
+      "message_format": {
+        "embed_style": true,
+        "entry_title": "\ud83d\udcc8 New Trade Executed",
+        "exit_title": "\ud83d\udcc9 Trade Closed",
+        "footer_text": "IBKR Trade Forwarder",
+        "show_pnl": true,
+        "show_avg_price": true,
+        "show_order_id": true,
+        "show_account": false,
+        "entry_color": 3066993,
+        "exit_color": 15548997
+      }
+    }
+  },
+  "app": {
+    "auto_reconnect": true,
+    "reconnect_delay": 5,
+    "log_level": "INFO",
+    "duplicate_filter_seconds": 10
+  }
+}
